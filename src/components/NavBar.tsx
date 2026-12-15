@@ -3,11 +3,11 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { TopAnnouncementBar } from "./navbar/TopAnnouncementBar";
-import { DesktopSearchInput } from "./navbar/DesktopSearchInput";
-import { NavActionIcons } from "./navbar/NavActionIcons";
-import { MobileNavDrawer } from "./navbar/MobileNavDrawer";
-import { DesktopMegaMenu } from "./navbar/DesktopMegaMenu";
+import { TopAnnouncementBar } from "./TopAnnouncementBar";
+import { DesktopSearchInput } from "./DesktopSearchInput";
+import { NavActionIcons } from "./NavActionIcons";
+import { MobileNavDrawer } from "./MobileNavDrawer";
+import { DesktopMegaMenu } from "./DesktopMegaMenu";
 
 export default function NavBar() {
     const [isScrolled, setIsScrolled] = useState(false);
