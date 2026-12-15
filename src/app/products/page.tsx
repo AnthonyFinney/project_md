@@ -239,7 +239,7 @@ export default function ProductsPage() {
         </div>
       </div>
 
-      <div className="max-w-[1600px] mx-auto px-6">
+      <div className="max-w-[1600px] mx-auto px-6 mb-10">
         {/* Horizontal Sub-Category Links */}
         <div className="flex items-center gap-6 py-4 text-[14px] font-medium text-gray-800 border-b border-transparent">
           <Link

@@ -20,7 +20,13 @@ import {
 
 const subNavData: Record<
   string,
-  { title: string; sidebarLinks: string[]; links: string[]; imgText: string; imgSrc: string }
+  {
+    title: string;
+    sidebarLinks: string[];
+    links: string[];
+    imgText: string;
+    imgSrc: string;
+  }
 > = {
   "New In": {
     title: "See All New Arrivals",
@@ -90,7 +96,8 @@ const subNavData: Record<
       "Essential Oils",
     ],
     imgText: "Premium Home Ambiance",
-    imgSrc: "/images/subNav/Perfume_bottle_with_jasmine_flowers_202605111300.jpeg",
+    imgSrc:
+      "/images/subNav/Perfume_bottle_with_jasmine_flowers_202605111300.jpeg",
   },
   Accessories: {
     title: "See All Accessories",
@@ -107,7 +114,8 @@ const subNavData: Record<
       "Travel Atomizers",
     ],
     imgText: "Fragrance Ritual Accessories",
-    imgSrc: "/images/subNav/Chrysanthemum_and_Jasmine_petals…_202605111300.jpeg",
+    imgSrc:
+      "/images/subNav/Chrysanthemum_and_Jasmine_petals…_202605111300.jpeg",
   },
   "Gifts & Sets": {
     title: "See All Gifts",
@@ -124,7 +132,8 @@ const subNavData: Record<
       "Bespoke Gifting",
     ],
     imgText: "Curated Fragrance Gifts",
-    imgSrc: "/images/subNav/gemini-3-pro-image-preview-2k_a_Use_the_uploaded_IRI (1).png",
+    imgSrc:
+      "/images/subNav/gemini-3-pro-image-preview-2k_a_Use_the_uploaded_IRI (1).png",
   },
 };
 
@@ -248,9 +257,9 @@ export default function NavBar() {
           {/* Left: Logo & Desktop Links */}
           <div className="flex items-center lg:gap-8">
             <Link href="/" className="flex items-center mr-4">
-              <div className="relative w-[80px] h-[70px] lg:w-[160px] lg:h-[140px] text-[#092119] lg:mb-5">
+              <div className="relative w-[80px] h-[70px] lg:w-[140px] lg:h-[120px] text-[#092119] lg:mb-5 lg:ml-10">
                 <Image
-                  src="/Logo.svg"
+                  src="/Logo1.svg"
                   alt="Logo"
                   fill
                   className="object-contain" // Ensures the logo never stretches
