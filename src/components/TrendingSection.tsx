@@ -51,10 +51,6 @@ export default function TrendingSection({
     const scrollRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-        // Shuffle the products on mount so each instance of the component
-        // shows a different random order. We do this in useEffect to avoid
-        // hydration mismatches between server and client renders.
-        // eslint-disable-next-line react-hooks/set-state-in-effect
         setDisplayProducts(
             [...products].sort(() => 0.5 - Math.random()).slice(0, 8),
         );
