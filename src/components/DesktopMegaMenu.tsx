@@ -1,5 +1,6 @@
 "use client";
 
+import { useRef } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { NAV_CATEGORIES, SUB_NAV_DATA } from "./navData";
@@ -15,10 +16,30 @@ export function DesktopMegaMenu({
     isCompactHeader,
     onSelectCategory,
 }: DesktopMegaMenuProps) {
+    const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
     const activeData = openCategory ? SUB_NAV_DATA[openCategory] : undefined;
 
+    const clearCloseTimeout = () => {
+        if (closeTimeoutRef.current) {
+            clearTimeout(closeTimeoutRef.current);
+            closeTimeoutRef.current = null;
+        }
+    };
+
+    const handleOpenCategory = (category: string) => {
+        clearCloseTimeout();
+        onSelectCategory(category);
+    };
+
+    const handleScheduleClose = () => {
+        clearCloseTimeout();
+        closeTimeoutRef.current = setTimeout(() => {
+            onSelectCategory(null);
+        }, 120);
+    };
+
     return (
-        <>
+        <div onMouseLeave={handleScheduleClose}>
             <div
                 className={`hidden w-full items-center justify-center gap-9 overflow-hidden bg-transparent transition-all duration-500 ease-in-out lg:flex ${
                     isCompactHeader
@@ -32,9 +53,12 @@ export function DesktopMegaMenu({
                         <button
                             key={name}
                             type="button"
+                            onMouseEnter={() => handleOpenCategory(name)}
+                            onFocus={() => handleOpenCategory(name)}
                             onClick={() =>
                                 onSelectCategory(isActive ? null : name)
                             }
+                            aria-expanded={isActive}
                             className={`flex items-center gap-1.5 text-[14px] font-medium tracking-tight transition-colors outline-none hover:text-black ${
                                 isActive ? "text-black" : "text-gray-500"
                             }`}
@@ -48,15 +72,10 @@ export function DesktopMegaMenu({
                         </button>
                     );
                 })}
-                <Link
-                    href="/sale"
-                    className="text-[14px] font-medium tracking-tight text-[#008a54] transition-colors hover:text-black"
-                >
-                    Sale
-                </Link>
             </div>
 
             <div
+                onMouseEnter={clearCloseTimeout}
                 className={`bg-metallic-nav absolute left-0 hidden w-full origin-top overflow-hidden border-b shadow-lg transition-all duration-500 ease-in-out lg:block ${
                     isCompactHeader ? "top-[108px]" : "top-[160px]"
                 } ${
@@ -121,6 +140,6 @@ export function DesktopMegaMenu({
                     </div>
                 </div>
             </div>
-        </>
+        </div>
     );
 }

@@ -99,7 +99,7 @@ export default function CampaignSection() {
 
                             <m.h2
                                 variants={itemVariants}
-                                className="mb-8 text-[32px] font-serif leading-[1.1] text-white md:text-[36px] lg:text-[42px] max-w-[320px]"
+                                className="mb-8 text-[32px] font-serif leading-[1.1] text-white md:text-[36px] lg:text-[42px] w-full"
                             >
                                 {campaign.title}
                             </m.h2>

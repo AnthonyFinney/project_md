@@ -26,7 +26,6 @@ interface NavActionIconsProps {
 
 export function NavActionIcons({
     isCompactHeader,
-    isSearchOpen,
     isUserMenuOpen,
     isMobileMenuOpen,
     wishlistCount = 0,
@@ -60,17 +59,6 @@ export function NavActionIcons({
                 className="text-gray-900 hover:text-black"
             >
                 <MapPin className="h-[20px] w-[20px] stroke-[1.2] lg:h-[24px] lg:w-[24px]" />
-            </Link>
-
-            <Link
-                href="#"
-                aria-label="Wishlist"
-                className="relative text-gray-900 hover:text-black"
-            >
-                <Heart className="h-[20px] w-[20px] stroke-[1.2] lg:h-[24px] lg:w-[24px]" />
-                <span className="absolute -right-2 -top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#092119] text-[9px] font-bold text-white">
-                    {wishlistCount}
-                </span>
             </Link>
 
             <UserAccountMenu

@@ -70,23 +70,6 @@ export const SUB_NAV_DATA: Record<string, SubNavItem> = {
         imgText: "Exotic Oud & Bakhoor",
         imgSrc: "/images/subNav/Make_same_image_different_angle_202605111301.jpeg",
     },
-    "Home Fragrance": {
-        title: "See All Home Fragrances",
-        sidebarLinks: [
-            "Scenting Your Home",
-            "Luxury Candle Collection",
-            "Reed Diffuser Guide",
-            "Aromatherapy Essentials",
-        ],
-        links: [
-            "Luxury Candles",
-            "Reed Diffusers",
-            "Room & Linen Sprays",
-            "Essential Oils",
-        ],
-        imgText: "Premium Home Ambiance",
-        imgSrc: "/images/subNav/Perfume_bottle_with_jasmine_flowers_202605111300.jpeg",
-    },
     Accessories: {
         title: "See All Accessories",
         sidebarLinks: [
@@ -103,23 +86,6 @@ export const SUB_NAV_DATA: Record<string, SubNavItem> = {
         ],
         imgText: "Fragrance Ritual Accessories",
         imgSrc: "/images/subNav/Chrysanthemum_and_Jasmine_petals…_202605111300.jpeg",
-    },
-    "Gifts & Sets": {
-        title: "See All Gifts",
-        sidebarLinks: [
-            "Gifting Guide",
-            "Corporate Gifts",
-            "Bridal Collections",
-            "E-Gift Cards",
-        ],
-        links: [
-            "Perfume Gift Sets",
-            "Oud & Burner Sets",
-            "Discovery Sample Kits",
-            "Bespoke Gifting",
-        ],
-        imgText: "Curated Fragrance Gifts",
-        imgSrc: "/images/subNav/gemini-3-pro-image-preview-2k_a_Use_the_uploaded_IRI (1).png",
     },
 };
 
