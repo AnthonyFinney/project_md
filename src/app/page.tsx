@@ -12,6 +12,8 @@ import BestSellersSection from "@/components/BestSellersSection";
 import CampaignSection from "@/components/CampaignSection";
 import WeAreLacosteSection from "@/components/WeAreLacosteSection";
 
+gsap.registerPlugin(ScrollTrigger);
+
 export default function Home() {
     useEffect(() => {
         const prefersReduced = window.matchMedia(
