@@ -333,12 +333,12 @@ export default function Footer() {
                 whileInView="visible"
                 viewport={{ once: false, amount: 0.5 }}
                 variants={containerVariants}
-                className="flex w-full overflow-hidden bg-[#0a2319] py-6 lg:py-8"
+                className="flex w-full overflow-hidden bg-[#0a2319] py-6 lg:py-8 lobster-two"
             >
                 <m.div variants={itemVariants} className="w-full select-none">
                     <svg
                         viewBox="0 0 1000 180"
-                        className="w-full h-auto fill-[#ffffff] font-serif"
+                        className="w-full h-auto fill-[#ffffff]"
                         preserveAspectRatio="xMidYMid meet"
                     >
                         <text
