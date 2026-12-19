@@ -88,8 +88,8 @@ export default function Footer() {
                         variants={itemVariants}
                         className="flex flex-col items-center gap-3 md:w-1/4 text-center"
                     >
-                        <Headphones className="h-6 w-6 stroke-[1.5]" />
-                        <span className="text-[12px] lg:text-[13px] font-medium">
+                        <Headphones className="h-6 w-6 lg:h-7 lg:w-7 stroke-[1.5]" />
+                        <span className="text-[12px] lg:text-[15px] font-medium">
                             Customer Service
                         </span>
                     </m.div>
@@ -97,8 +97,8 @@ export default function Footer() {
                         variants={itemVariants}
                         className="flex flex-col items-center gap-3 md:w-1/4 text-center"
                     >
-                        <RefreshCw className="h-6 w-6 stroke-[1.5]" />
-                        <span className="text-[12px] lg:text-[13px] font-medium">
+                        <RefreshCw className="h-6 w-6 lg:h-7 lg:w-7 stroke-[1.5]" />
+                        <span className="text-[12px] lg:text-[15px] font-medium">
                             Free Returns
                         </span>
                     </m.div>
@@ -106,8 +106,8 @@ export default function Footer() {
                         variants={itemVariants}
                         className="flex flex-col items-center gap-3 md:w-1/4 text-center"
                     >
-                        <CreditCard className="h-6 w-6 stroke-[1.5]" />
-                        <span className="text-[12px] lg:text-[13px] font-medium">
+                        <CreditCard className="h-6 w-6 lg:h-7 lg:w-7 stroke-[1.5]" />
+                        <span className="text-[12px] lg:text-[15px] font-medium">
                             Safe & Secure Payment
                         </span>
                     </m.div>
@@ -115,8 +115,8 @@ export default function Footer() {
                         variants={itemVariants}
                         className="flex flex-col items-center gap-3 md:w-1/4 text-center"
                     >
-                        <Truck className="h-6 w-6 stroke-[1.5]" />
-                        <span className="text-[12px] lg:text-[13px] font-medium">
+                        <Truck className="h-6 w-6 lg:h-7 lg:w-7 stroke-[1.5]" />
+                        <span className="text-[12px] lg:text-[15px] font-medium">
                             Free Shipping for Members
                         </span>
                     </m.div>
@@ -138,12 +138,12 @@ export default function Footer() {
                         className="w-full border-b border-white/10 p-6 sm:p-8 lg:w-[28%] lg:border-b-0 lg:border-r lg:p-12"
                     >
                         <div className="mb-8 lg:mb-10 flex items-center gap-4">
-                            <div className="flex h-[70px] w-[70px] lg:h-[82px] lg:w-[82px] shrink-0 items-center justify-center rounded-full border border-white text-center font-serif text-[9px] lg:text-[10px] leading-tight">
+                            <div className="flex h-[70px] w-[70px] lg:h-[88px] lg:w-[88px] shrink-0 items-center justify-center rounded-full border border-white text-center font-serif text-[9px] lg:text-[11px] leading-tight">
                                 KRP CLUB
                                 <br />
                                 KANZA ROYAL PERFUMERY
                             </div>
-                            <p className="text-[13px] leading-relaxed">
+                            <p className="text-[13px] lg:text-[15px] leading-relaxed">
                                 Want exclusive offers & first access to
                                 products? Sign up.
                             </p>
@@ -155,7 +155,7 @@ export default function Footer() {
                         >
                             <div className="flex h-[50px] lg:h-[60px] w-full border border-white/30 bg-transparent">
                                 <div className="hidden sm:flex w-[35%] items-center border-r border-white/30 px-4">
-                                    <span className="text-[13px] font-semibold">
+                                    <span className="text-[13px] lg:text-[15px] font-semibold">
                                         Email address
                                     </span>
                                 </div>
@@ -166,13 +166,13 @@ export default function Footer() {
                                     onChange={(e) => setEmail(e.target.value)}
                                     disabled={status === "loading"}
                                     placeholder="Your Email Address"
-                                    className="w-full sm:w-[65%] bg-transparent px-4 text-[13px] text-white outline-none placeholder:text-gray-400 disabled:opacity-50"
+                                    className="w-full sm:w-[65%] bg-transparent px-4 text-[13px] lg:text-[15px] text-white outline-none placeholder:text-gray-400 disabled:opacity-50"
                                 />
                             </div>
                             <button
                                 type="submit"
                                 disabled={status === "loading"}
-                                className="flex h-[50px] lg:h-[64px] w-full items-center justify-center bg-white text-[11px] font-bold tracking-widest text-black transition-colors hover:bg-gray-200 disabled:cursor-not-allowed disabled:opacity-70"
+                                className="flex h-[50px] lg:h-[64px] w-full items-center justify-center bg-white text-[11px] lg:text-[13px] font-bold tracking-widest text-black transition-colors hover:bg-gray-200 disabled:cursor-not-allowed disabled:opacity-70"
                             >
                                 {status === "loading" ? (
                                     "SIGNING UP..."
@@ -185,7 +185,7 @@ export default function Footer() {
                             </button>
                             {feedback && (
                                 <p
-                                    className={`mt-2 text-[12px] ${
+                                    className={`mt-2 text-[12px] lg:text-[14px] ${
                                         status === "success"
                                             ? "text-emerald-400"
                                             : "text-red-400"
@@ -204,67 +204,67 @@ export default function Footer() {
                     >
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 lg:gap-8">
                             <div className="flex flex-col gap-3">
-                                <h4 className="mb-1 md:mb-2 text-[15px] font-semibold">
+                                <h4 className="mb-1 md:mb-2 text-[15px] lg:text-[17px] font-semibold">
                                     About Kanza
                                 </h4>
                                 <Link
                                     href="#"
-                                    className="text-[13px] text-gray-300 hover:text-white"
+                                    className="text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     Kanza Royal Perfumery
                                 </Link>
                                 <Link
                                     href="#"
-                                    className="text-[13px] text-gray-300 hover:text-white"
+                                    className="text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     Accessibility
                                 </Link>
                                 <Link
                                     href="#"
-                                    className="text-[13px] text-gray-300 hover:text-white"
+                                    className="text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     Brand Protection
                                 </Link>
                                 <Link
                                     href="#"
-                                    className="text-[13px] text-gray-300 hover:text-white"
+                                    className="text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     FAQ
                                 </Link>
                             </div>
 
                             <div className="flex flex-col gap-3">
-                                <h4 className="mb-1 md:mb-2 text-[15px] font-semibold">
+                                <h4 className="mb-1 md:mb-2 text-[15px] lg:text-[17px] font-semibold">
                                     Categories
                                 </h4>
                                 <Link
                                     href="#"
-                                    className="text-[13px] text-gray-300 hover:text-white"
+                                    className="text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     Browse Collection
                                 </Link>
                             </div>
 
                             <div className="flex flex-col gap-3">
-                                <h4 className="mb-1 md:mb-2 text-[15px] font-semibold">
+                                <h4 className="mb-1 md:mb-2 text-[15px] lg:text-[17px] font-semibold">
                                     Help & Contacts
                                 </h4>
                                 <Link
                                     href="#"
-                                    className="mb-1 text-[13px] text-gray-300 hover:text-white"
+                                    className="mb-1 text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     By phone or whatsapp
                                 </Link>
-                                <span className="text-[13px] font-semibold">
+                                <span className="text-[13px] lg:text-[15px] font-semibold">
                                     +880 1557-650304
                                 </span>
                                 <Link
                                     href="#"
-                                    className="mb-1 text-[13px] text-gray-300 hover:text-white"
+                                    className="mb-1 text-[13px] lg:text-[15px] text-gray-300 hover:text-white"
                                 >
                                     By email
                                 </Link>
-                                <span className="text-[13px] font-semibold">
+                                <span className="text-[13px] lg:text-[15px] font-semibold">
                                     kanzaroyalperfumery@gmail.com
                                 </span>
                             </div>
@@ -272,30 +272,29 @@ export default function Footer() {
 
                         {/* Payment Logos Placeholder */}
                         <div className="mt-12 lg:mt-16 flex flex-wrap items-center gap-4 lg:gap-6 opacity-80">
-                            <span className="text-[11px] font-bold text-[#e2136e]">
+                            <span className="text-[11px] lg:text-[13px] font-bold text-[#e2136e]">
                                 bKash
                             </span>
-                            <span className="text-[11px] font-bold text-[#f6921e]">
+                            <span className="text-[11px] lg:text-[13px] font-bold text-[#f6921e]">
                                 Nagad
                             </span>
-                            <span className="text-[11px] font-bold text-[#8c3494]">
+                            <span className="text-[11px] lg:text-[13px] font-bold text-[#8c3494]">
                                 Rocket
                             </span>
-                            <span className="text-[11px] font-bold text-[#ffd600]">
+                            <span className="text-[11px] lg:text-[13px] font-bold text-[#ffd600]">
                                 Upay
                             </span>
-                            <span className="text-[11px] font-bold italic">
+                            <span className="text-[11px] lg:text-[13px] font-bold italic">
                                 VISA
                             </span>
-                            <span className="text-[10px] font-bold">
+                            <span className="text-[10px] lg:text-[13px] font-bold">
                                 MasterCard
                             </span>
-                            <span className="text-[10px] font-bold">AMEX</span>
-                            <span className="text-[10px] font-bold">
-                                DBBL Nexus
+                            <span className="text-[10px] lg:text-[13px] font-bold">
+                                AMEX
                             </span>
-                            <span className="text-[10px] font-bold">
-                                Cash on Delivery
+                            <span className="text-[10px] lg:text-[13px] font-bold">
+                                DBBL Nexus
                             </span>
                         </div>
                     </m.div>
@@ -307,18 +306,18 @@ export default function Footer() {
                     >
                         <Link
                             href="https://www.instagram.com/kanza_royal_perfumery"
-                            className="flex items-center gap-3 text-[13px] text-gray-300 hover:text-white hover:underline"
+                            className="flex items-center gap-3 text-[13px] lg:text-[15px] text-gray-300 hover:text-white hover:underline"
                         >
-                            <span className="flex h-4 w-4 items-center justify-center font-bold text-sm">
+                            <span className="flex h-4 w-4 items-center justify-center font-bold text-sm lg:text-base">
                                 Ig
                             </span>{" "}
                             <span className="hidden lg:inline">Instagram</span>
                         </Link>
                         <Link
                             href="https://www.facebook.com/profile.php?id=61566971972126"
-                            className="flex items-center gap-3 text-[13px] text-gray-300 hover:text-white hover:underline"
+                            className="flex items-center gap-3 text-[13px] lg:text-[15px] text-gray-300 hover:text-white hover:underline"
                         >
-                            <span className="flex h-4 w-4 items-center justify-center font-bold text-sm">
+                            <span className="flex h-4 w-4 items-center justify-center font-bold text-sm lg:text-base">
                                 f
                             </span>{" "}
                             <span className="hidden lg:inline">Facebook</span>
@@ -361,7 +360,7 @@ export default function Footer() {
                     whileInView="visible"
                     viewport={{ once: false, amount: 0.5 }}
                     variants={containerVariants}
-                    className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between px-5 text-[11px] font-medium text-gray-500 lg:flex-row sm:px-6 lg:px-12"
+                    className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between px-5 text-[11px] lg:text-[13px] font-medium text-gray-500 lg:flex-row sm:px-6 lg:px-12"
                 >
                     <m.div
                         variants={itemVariants}
